@@ -2,7 +2,7 @@
 
 # Pauta para equipes — tarefas multiusuário ao vivo
 
-[![Testes](https://github.com/NullVulp/team-task-manager/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/team-task-manager/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/team-task-manager/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/team-task-manager/actions/workflows/testes.yml)
 
 Gerenciador de tarefas para equipes:
 
@@ -20,7 +20,7 @@ Quando duas pessoas editam a mesma tarefa ao mesmo tempo, **edições em campos 
 
 O front é **React + TypeScript** (Vite). O back é **Node.js** com SQLite embutido (`node:sqlite`), sem dependências de servidor. As mudanças chegam aos outros por **Server-Sent Events**.
 
-> **Nível 3 da série Pauta.** O [task-manager](https://github.com/NullVulp/task-manager) (nível 1) guardava tudo no navegador, e a [api-task-manager](https://github.com/NullVulp/api-task-manager) (nível 2) levou as tarefas para uma API com banco e ETag. Aqui o mesmo cadastro rápido em linguagem natural (`Revisar contrato sexta !alta #juridico`) ganha pessoas: `@bruno` atribui a tarefa.
+> **Nível 3 da série Pauta.** O [task-manager](https://github.com/CodeWhispering/task-manager) (nível 1) guardava tudo no navegador, e a [api-task-manager](https://github.com/CodeWhispering/api-task-manager) (nível 2) levou as tarefas para uma API com banco e ETag. Aqui o mesmo cadastro rápido em linguagem natural (`Revisar contrato sexta !alta #juridico`) ganha pessoas: `@bruno` atribui a tarefa.
 
 ![Quadro da Ana recebendo, ao vivo, a mudança que o Bruno fez em outra janela](screenshots/desktop.png)
 
@@ -167,8 +167,8 @@ O arrastar e soltar do quadro usa o arrastar nativo do navegador e não tem test
 
 A mesma ideia (o app de tarefas "Pauta") cresceu em três etapas, cada uma mostrando uma camada diferente:
 
-- [#16 Gerenciador de tarefas](https://github.com/NullVulp/task-manager): só no navegador: interface, cadastro rápido em linguagem natural e dados guardados no próprio navegador.
-- [#28 API de tarefas](https://github.com/NullVulp/api-task-manager): o back-end: API REST com SQLite e proteção contra duas edições ao mesmo tempo (ETag/If-Match).
+- [#16 Gerenciador de tarefas](https://github.com/CodeWhispering/task-manager): só no navegador: interface, cadastro rápido em linguagem natural e dados guardados no próprio navegador.
+- [#28 API de tarefas](https://github.com/CodeWhispering/api-task-manager): o back-end: API REST com SQLite e proteção contra duas edições ao mesmo tempo (ETag/If-Match).
 - **#96 Pauta para equipes: tarefas multiusuário (este):** o produto multiusuário: equipes, papéis, atualização ao vivo e junção de edições simultâneas campo a campo.
 
 ## Licença
